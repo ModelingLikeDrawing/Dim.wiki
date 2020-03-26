@@ -19,7 +19,7 @@ Stress testing our application, which is running locally on our computer using "
 * The scripts to insure the stress tests are written in JavaScript. 
 * It took one week for the scripts to be operational.
 
-# Positive Consequences
+# Positive consequences
 * Both of the stress tests work perfectly. 
 //ici faut mettre du code peut-etre
 

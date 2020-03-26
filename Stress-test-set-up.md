@@ -24,7 +24,7 @@ Stress testing our application, which is running locally on our computer using "
 //ici faut mettre du code peut-etre
 
 # Negative consequences
-* Latency issues:
- - when the traffic is too high, the system takes too long to respond or even crash. 
-* No load balancing:
- - Only one neural network is working for each model.
+## Latency issues:
+* when the traffic is too high, the system takes too long to respond or even crash. 
+## No load balancing:
+* Only one neural network is working for each model.

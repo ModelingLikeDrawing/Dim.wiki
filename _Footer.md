@@ -1,4 +1,4 @@
-# Stress test
+# Stress tests
 
 Stress testing our application, witch is running locally on our computer using "docker-compose" technology, in order to determine the robustness, availability and observe it's behavior.
 * Will our application behave exactly how we expected ? 

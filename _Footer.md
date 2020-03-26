@@ -8,8 +8,7 @@ Stress testing our application, witch is running locally on our computer using "
 * What environment is needed to run these Use cases ?
  
 # 1 Room N users
-N users join **one** room  and each one of them starts to draw shapes
-
+**N** users join **one** room  and each one of them starts to draw shapes
 
 # N Room N users
-Each one of the N users creates and joins his own room and start drawing  
+Each one of the **N** users creates and joins **his own** room and start drawing  

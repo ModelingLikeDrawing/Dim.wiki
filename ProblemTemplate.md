@@ -21,7 +21,7 @@ Chosen option: "[option 1]", because [justification. e.g., only option, which me
 
 ### [option 1]
 
-[example | description | pointer to more information | …] <!-- optional -->
+[example | description | pointer to more information | …] 
 
 * Good, because [argument a]
 * Good, because [argument b]
@@ -38,24 +38,24 @@ Chosen option: "[option 1]", because [justification. e.g., only option, which me
 * [e.g., compromising quality attribute, follow-up decisions required, …]
 * …
 
+### [option 1]
 
-### [option 2]
-
-[example | description | pointer to more information | …] <!-- optional -->
-
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-### [option 3]
-
-[example | description | pointer to more information | …] <!-- optional -->
+[example | description | pointer to more information | …] 
 
 * Good, because [argument a]
 * Good, because [argument b]
 * Bad, because [argument c]
 * … <!-- numbers of pros and cons can vary -->
+
+### Positive Consequences
+
+* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
+* …
+
+### Negative Consequences 
+
+* [e.g., compromising quality attribute, follow-up decisions required, …]
+* …
 
 ## Links <!-- optional -->
 

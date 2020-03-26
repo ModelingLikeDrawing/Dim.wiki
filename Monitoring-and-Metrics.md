@@ -16,5 +16,27 @@ Many aspect of the our system can be monitored.
 # Positive Consequences
 
 
+
+
+
+# Negative consequences
+
+# Metrics
+
+The monitoring system that we chose gathers **metrics**.
+These **metrics** are primary material that we can use to understand why things appear to be broken.
+
+# RbbitMQ metrics
+
+
+# Results
+
+
+# Positive Consequences
+
+
+
+
+
 # Negative consequences
 

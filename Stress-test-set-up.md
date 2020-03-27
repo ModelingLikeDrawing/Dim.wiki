@@ -12,7 +12,7 @@ Stress testing our application, which is running locally on our computer using "
 ## 1 Room N users
 **N** users join **one** room  and each one of them starts drawing shapes.
 
-## N Room N users
+## N Room M users
 **N** users create and join the room and start drawing.
 
 ## Results

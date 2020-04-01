@@ -13,5 +13,8 @@
     * Simply manually start X Neural Network from the orchestrator( python docker run ) ( Maybe rabbit queue won't cause us any problem)
     * HAProxy
   * Inference : docker-compose scalability Scale(N) hoping rabbitmq queue won't cause any problem 
+# Update
+* Starting two or more Neural Networks connected to the same queue result in multiple NN resolution .
+  (Let's see is we can configure the rbmq queue to have many consumers ) 
   
 

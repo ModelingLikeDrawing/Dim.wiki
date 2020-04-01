@@ -1,7 +1,7 @@
 # What we have done so far : 
 * Generate a meaningful sequence of messages
 * run N users in one room
-* run N users in M rooms (N user is each room)
+* run N users in M rooms (N user in each room)
 # Pending Tasks
 * Rabbit metrics(Maybe we will drop this idea because it does not help in our case of study)
 * Manual statistics:

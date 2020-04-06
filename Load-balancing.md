@@ -8,51 +8,27 @@ When a user starts drawing :
 1. * Launch a **certain number of Neural Network containers** and load balance between them ( round robin ).
 2. * Launch for every room its **own Neural Network container**.
 
-## Decision Outcome
-
-Chosen option: "[option 2]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
-
 ## Options detailed description
 
 ### Launch a **certain number of Neural Network containers** :
 
-[example | description | pointer to more information | …] 
+When a user enter a room, X  neural network containers are lunched ( x is a number that we can change as we want), and we load balance between them using a a round robin algorithm that we coded ourselves.
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+* Good, because it responded to the requests we wanted. Now 
+* Bad, because it s not dynamic like we wanted in the first place. We have 3 working Neural Network containers even if we have one user who is drawing ( In this case only one could do the work). 
 
-### Positive Consequences
+### Launch for every room its **own Neural Network container** :
 
-* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-* …
+When a user enter a room, a neural network container is launched. So at the end, every room has its own Neural Network.
 
-### Negative Consequences 
+* Good, because it responded to the requests we wanted and the containers are launched on demand.  
 
-* [e.g., compromising quality attribute, follow-up decisions required, …]
-* …
+## Decision Outcome
 
-### [option 1]
+Chosen option: "[Launch for every room its **own Neural Network container**]", because :
+* It's better to launch containers when we need them.
 
-[example | description | pointer to more information | …] 
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+### Things to adjust 
 
-### Positive Consequences
-
-* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-* …
-
-### Negative Consequences 
-
-* [e.g., compromising quality attribute, follow-up decisions required, …]
-* …
-
-## Links <!-- optional -->
-
-* [Link type] [Link to ADR] <!-- example: Refined by [ADR-0005](0005-example.md) -->
-* … <!-- numbers of links can vary -->
+* We have to find a solution to stop the running containers when we don't use them.

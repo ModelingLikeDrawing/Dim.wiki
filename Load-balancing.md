@@ -29,6 +29,6 @@ Chosen option: "[Launch for every room its **own Neural Network container**]", b
 * It's better to launch containers when we need them.
 
 
-### Things to adjust 
+# Things to adjust 
 
 * We have to find a solution to stop the running containers when we don't use them.

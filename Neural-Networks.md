@@ -1,6 +1,5 @@
 # Neural Networks Configuration
-At this level we can launch our scripts to stress test our system, but we have noticed that for the first use case ( 1 Room & N users ) we had some issues :
-* When you have a large number of users who are drawing in room "X", the users in another room "Y", have to wait that the Neural Network finish the query of the room"X" to start recognition.
+After starting the Neural Networks containers 
   
 
 ## Considered Options

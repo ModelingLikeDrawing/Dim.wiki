@@ -4,21 +4,17 @@ At this level we can launch our scripts to stress test our system, but we have n
   
 
 ## Considered Options
+When a user starts drawing :
+1. * Launch a **certain number of Neural Network containers** and load balance between them ( round robin ).
+2. * Launch for every room its **own Neural Network container**.
 
-* [option 1]
-* [option 2]
-* [option 3]
-* … <!-- numbers of options can vary -->
+## Decision Outcome
 
-## Decision Outcome <!-- optional -->
+Chosen option: "[option 2]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
 
-If we did not implements all the options:
+## Options detailed description
 
-Chosen option: "[option 1]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
-
-## Options detailled description
-
-### [option 1]
+### Launch a **certain number of Neural Network containers** :
 
 [example | description | pointer to more information | …] 
 

@@ -1,9 +1,13 @@
-## check all messages on RabbitMQ to be sure that we have the exact number on different queues and to know when the test is done ( capture = analyse < the inference takes more time that the NN> ) 
+## check all messages on RabbitMQ 
+### To be sure that we have the exact number on different queues and to know when the test is done ( capture = analyse < the inference takes more time that the NN> ) 
+
 ## we added Record 
 ### les temps d'envoie:  navigateur -> NN -> inference -> nafigateur 
-## Premier diagrame : 
-### Le phénomene de plateau 
+
+## Premier diagrame ( Le phénomene de plateau)
+
 ## Containers CPU and MEM stats  ( pour voir qui utilise le plus de ressources )
+
 # Passage sur AWS
 ## Automatisation du lancement des machines sur aws 
 ### Avec une commande

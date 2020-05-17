@@ -13,6 +13,7 @@
 4. on launch nos tests ( selenium )
 5. on extrait notre data 
 6. une fois le test est terminé on upload le tout sur s3 
+7. on terminate la machine
 
 ## Interpretation de la data 
 ### phenomene de plateau ( l'inference repete la meme chose en boucle)
